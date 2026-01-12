@@ -4,10 +4,10 @@
 
 * Clone folder from github
 ```bash
-clone ffggg
+git clone https://github.com/Emeline2100/Team_15_Final_Submission.git
 ```
 
-* open project in vs code and navigate to project folder `ISIC` and then create virtual enviromnemtn and acftivate it.
+* Open project in vs code and navigate to project folder `ISIC` and then create virtual enviromnemtn and acftivate it.
 ```bash
 python -m venv isic_venv
 
@@ -19,7 +19,7 @@ isic_venv\Scripts\activate
 ```bash
 pip install -r requirements.txt
 ```
-* within project folder with activated env, run streamlit interface
+* Within project folder with activated env, run streamlit interface
 
 ```bash
 streamlit run .\appp.py 
