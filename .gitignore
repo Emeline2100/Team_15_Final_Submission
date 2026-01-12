@@ -1,0 +1,56 @@
+# ===============================
+# Python cache & compiled files
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===============================
+# Virtual environments
+# ===============================
+isic_venv/
+env/
+isic_venv/
+.venv/
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.*
+
+# ===============================
+# Jupyter Notebook checkpoints
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Data files (DO NOT commit raw data)
+# ===============================
+*.csv
+*.xlsx
+*.xls
+
+
+# ===============================
+# Streamlit
+# ===============================
+.streamlit/
+streamlit.log
+
+
+# ===============================
+# IDE / Editor settings
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# Misc
+# ===============================
+coverage/
+htmlcov/
+pytest_cache/
